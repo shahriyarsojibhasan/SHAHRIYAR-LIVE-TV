@@ -1,7 +1,7 @@
 #EXTM3U
 # SHAHRIYAR LIVE TV - 100% Policy-Compliant & Verified Public Live Streams
-# Updated on: 2026-12-26 22:43:24 (BDT)
-# Total Playable Channels: 458
+# Updated on: 2026-12-27 02:33:52 (BDT)
+# Total Playable Channels: 446
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjz0o_rUO-ESkNHIPrS97j51IBvyY35Z8GmEmmDOLQtRmErsvwvDka4XGmqpDlcDy6iNkfo3mc-ApousuAR4mrZoFlGYeBSO6HKxnlM62ODaMOAhOIAzXp34Q5pO39RV6UIKS-WjKFLh6tLB3KLHxqTivKYmRTdnZEmm9xUZw5tFeZ5YakHpd0jF3DU" group-title="🎬 PROMO",SHAHRIYAR LIVE TV Official
 https://github.com/shahriyarsojibhasan/SHAHRIYAR-LIVE-TV/raw/refs/heads/main/assest/shahriyarlivetv.m3u8
@@ -26,8 +26,6 @@ https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ananda_tv.png" group-title="🇧🇩 BANGLADESH",Ananda TV HD
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bhi_channel.png" group-title="🇧🇩 BANGLADESH",BHI Channel
-https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/btv_hd.svg" group-title="🇧🇩 BANGLADESH",BTV HD
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png" group-title="🇧🇩 BANGLADESH",Bangla Jago
@@ -66,10 +64,6 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://cdn.pishow.tv/ott/live/37/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_tripura.png" group-title="🇧🇩 BANGLADESH",DD Tripura
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index_3.m3u8
-#EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/76717b7a598a30815a1bdb16ecd3af6c" group-title="🇧🇩 BANGLADESH",Deepto TV
-https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deepto_tv_hd.png" group-title="🇧🇩 BANGLADESH",Deepto TV HD
-https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/desh-bangla-tv.png" group-title="🇧🇩 BANGLADESH",Desh Bangla TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/739539785304281088/zMwNO936_400x400.jpg" group-title="🇧🇩 BANGLADESH",Deshe Bideshe
@@ -188,6 +182,8 @@ https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
 #EXTINF:-1 tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="⚽ SPORTS",Africa 24 Sport
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="⚽ SPORTS",Al Iraqia Sport
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ADQkn9l.png" group-title="⚽ SPORTS",Alkass Eight
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6RGNGsM.png" group-title="⚽ SPORTS",Alkass Five
@@ -200,14 +196,12 @@ http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="⚽ SPORTS",Alkass SHOOF
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="⚽ SPORTS",Alkass SHOOF 2
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
-#EXTINF:-1 tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png" group-title="⚽ SPORTS",Alkass SHOOF 3
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3eyHP3S.png" group-title="⚽ SPORTS",Alkass Seven
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CrPSPSC.png" group-title="⚽ SPORTS",Alkass Six
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zbWYks3.png" group-title="⚽ SPORTS",Alkass Ten
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/d57BdFh.png" group-title="⚽ SPORTS",Alkass Three
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8w61kFX.png" group-title="⚽ SPORTS",Alkass Two
@@ -322,6 +316,8 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/V562tpO.png" group-title="⚽ SPORTS",beIN SPORTS XTRA en Espanol
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="⚽ SPORTS",beIN Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="⚽ SPORTS",beIN Sports 1
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="⚽ SPORTS",beIN Sports 1 France
@@ -334,24 +330,22 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
 http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="⚽ SPORTS",beIN Sports 3
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="⚽ SPORTS",beIN Sports 3 Turk
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="⚽ SPORTS",beIN Sports 4
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="⚽ SPORTS",beIN Sports 4 Turk
 http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="⚽ SPORTS",beIN Sports 5
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="⚽ SPORTS",beIN Sports 6
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="⚽ SPORTS",beIN Sports 7
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="⚽ SPORTS",beIN Sports 8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uqVwDrB.png" group-title="⚽ SPORTS",beIN Sports English 1
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="⚽ SPORTS",beIN Sports News
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="⚽ SPORTS",beIN Sports USA
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="⚽ SPORTS",beIN Sports Xtra 1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="⚽ SPORTS",beIN Sports Xtra 2
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10" group-title="⚽ SPORTS",beIN Sports Xtra 4
@@ -360,16 +354,12 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10" group-title="⚽ SPORTS",beIN Sports Xtra 6
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png" group-title="⚽ SPORTS",beIN Sports Xtra 7
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png" group-title="⚽ SPORTS",beIN Sports Xtra 8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" group-title="⚽ SPORTS",beIN Sports Xtra 9
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/06f5b193bfa4d31310ee934eb3c2222e" group-title="⚽ SPORTS",speed sports 1
 https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_10TV/images/LOGO_HD/image.png" group-title="📰 NEWS",10 TV
-https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bSXKdK5.png" group-title="📰 NEWS",100% NEWS
 http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FvEp1S2.png" group-title="📰 NEWS",13 Siam Thai
@@ -404,8 +394,6 @@ https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
 https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png" group-title="📰 NEWS",4TV News
 https://cdn.pishow.tv/ott/live/1007/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/l3EcRnZ.png" group-title="📰 NEWS",6 TV Telugu
-https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Q9iCxg1.png" group-title="📰 NEWS",6PR
 https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jcl1nNR.png" group-title="📰 NEWS",7 Info
@@ -472,8 +460,6 @@ https://fta.ektv.in/live/641/master.m3u8
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AVfTwNw.png" group-title="📰 NEWS",ADN TV
 https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DT9VB1Q.png" group-title="📰 NEWS",AJ Net News
-http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8
 #EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png" group-title="📰 NEWS",AKD Calcutta News
 https://live.legitpro.co.in/cnnnews/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="📰 NEWS",AL24 News
@@ -552,8 +538,6 @@ https://canaletaplus.com:3922/live/cosmoslive.m3u8
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/6dd20ecde19ea3f6b6cf6c040701973e" group-title="📰 NEWS",Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png" group-title="📰 NEWS",Globe TV
-https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png" group-title="📰 NEWS",Headlines Tripura
 https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png" group-title="📰 NEWS",High News
@@ -576,6 +560,8 @@ https://stream.ottlive.co.in/onkarnews/index.m3u8
 http://158.69.24.53:8080/probashi_tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/947715e0a22f16ac21805073ce6eb0b6" group-title="📰 NEWS",Republic TV Bharat
 https://tvsen6.aynaott.com/faGd3tuq/index.m3u8?e=1784102553&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8133079644fb0609090a409e519aaa73
+#EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/80e4113d034ad20bcbea341dcb4ae27e" group-title="📰 NEWS",Sadhna Prime News
+https://tvsen6.aynaott.com/WZUs6gAU/index.m3u8?e=1784102556&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=49ac20f3ecb8e9577b16afd7195615fa
 #EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/69d8281f965475f3293a3e30de8c0ccb" group-title="📰 NEWS",Sky News
 https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29
 #EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/78b7ab973209ec06346cf8acfd8544cd" group-title="📰 NEWS",Sky News Weather
@@ -668,6 +654,8 @@ https://atomic.streamnet.ro/atomictv.m3u8
 https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3I1n7fO.png" group-title="🎵 MUSIC",Avang TV
 https://hls.avang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/g1BFoSs.png" group-title="🎵 MUSIC",Azahares Radiovisual Multimedia
+https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-bhojpuri.png" group-title="🎵 MUSIC",B4U Bhojpuri
 https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540" group-title="🎵 MUSIC",B4U Kadak
@@ -734,8 +722,6 @@ http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8
 http://213.91.179.28:8000/play/a08g
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="👶 KIDS",Cartoon Network CEE France
 http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="👶 KIDS",Cartoon Network CEE Poland
-http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="👶 KIDS",Cartoon Network CEE Ukraine
 http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="👶 KIDS",Cartoon Network Latin America Brazil
@@ -744,8 +730,6 @@ https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="👶 KIDS",Cartoon Network Latin America South Pacific
 http://45.167.1.138:8000/play/a00w
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="👶 KIDS",Cartoon Network MENA
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="👶 KIDS",Cartoon Network Western Europe Sweden
 http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6vYWCD0.png" group-title="👶 KIDS",Cartoonito (Italy) HD
@@ -780,8 +764,6 @@ http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🌍 DOCUMENTARY",Animal Planet (United States)
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🌍 DOCUMENTARY",Animal Planet Europe
-http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Pxrl9Ug.png" group-title="🌍 DOCUMENTARY",Archivos Forenses
 https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="🌍 DOCUMENTARY",Asharq Discovery
@@ -840,8 +822,6 @@ https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
 https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Y4ahiYu.png" group-title="🌍 DOCUMENTARY",Ecovision
 https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="🌍 DOCUMENTARY",M3U World 4K
-https://m3uworld4k.paid4k.workers.dev/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="🌐 GENERAL",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OIFK6JB.png" group-title="🌐 GENERAL",Animation+
@@ -878,8 +858,6 @@ https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 #EXTINF:-1 tvg-logo="https://s4.gifyu.com/images/image534fa27d7683f33d.png" group-title="🌐 GENERAL",Ekushey TV
 http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
-#EXTINF:-1 tvg-logo="https://jtbsclassic.dpdns.org/logo.png" group-title="🌐 GENERAL",JTBS Classic
-https://jtbsclassic.dpdns.org/live.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jhankar-tv.png" group-title="🌐 GENERAL",Jhankar TV
 https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jonmo-bhumi-tv.png" group-title="🌐 GENERAL",Jonmo Bhumi TV
@@ -918,7 +896,5 @@ https://stream.ottlive.co.in/sristitv/index.m3u8
 https://legitpro.co.in/taratv/taratv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="🌐 GENERAL",Travelxp HD
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vision.png" group-title="🌐 GENERAL",Vision 24
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/vision24.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbbhakti.png" group-title="🌐 GENERAL",ZB Bhakti
 https://server.zillarbarta.com/zbbhakti/index.m3u8
